@@ -21,7 +21,7 @@ function Navbar({ activePage, theme, onThemeChange }) {
       <aside className={open ? 'sidebar open' : 'sidebar'}>
         <div className="sidebar-head">
           <a className="brand" href={toPath('home')} aria-label="RAMZY VD home" onClick={() => setOpen(false)}>
-            <span className="brand-mark">BH</span>
+            <span className="brand-mark">RV</span>
             <span><strong>RAMZY VD</strong><small>Real movie hub</small></span>
           </a>
         </div>
