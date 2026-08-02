@@ -1,6 +1,9 @@
 const TMDB_API = 'https://api.themoviedb.org/3'
 const TMDB_IMAGE = 'https://image.tmdb.org/t/p'
-const tmdbKey = import.meta.env.VITE_TMDB_API_KEY
+// TMDB browser keys are intentionally public. Keep an in-app fallback so a
+// static deployment still has movie discovery when its host has no env vars.
+// A host-provided VITE_TMDB_API_KEY can still override this value.
+const tmdbKey = import.meta.env.VITE_TMDB_API_KEY || '7661f332741402639c8474cadb57cb75'
 
 const fetchWithTimeout = async (url, options = {}) => {
   const controller = new AbortController()
