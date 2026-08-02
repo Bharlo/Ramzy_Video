@@ -1,0 +1,2 @@
+function Login() { return <section className="auth-page"><form className="auth-card"><span className="eyebrow">Welcome back</span><h1>Sign in to RAMZY VD</h1><label>Email<input type="email" placeholder="you@example.com" /></label><label>Password<input type="password" placeholder="Your password" /></label><a className="primary-button large" href="#home">Login</a><p>New here? <a href="#register">Create an account</a></p></form></section> }
+export default Login

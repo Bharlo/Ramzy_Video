@@ -1,0 +1,2 @@
+function Register() { return <section className="auth-page"><form className="auth-card"><span className="eyebrow">Start watching</span><h1>Create your account</h1><label>Name<input placeholder="Your name" /></label><label>Email<input type="email" placeholder="you@example.com" /></label><label>Password<input type="password" placeholder="Create password" /></label><a className="primary-button large" href="#home">Register</a><p>Already a member? <a href="#login">Login</a></p></form></section> }
+export default Register

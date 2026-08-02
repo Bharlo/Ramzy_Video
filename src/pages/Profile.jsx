@@ -1,0 +1,4 @@
+import { useState } from 'react'
+import { getProfile, saveProfile } from '../services/auth.js'
+function Profile() { const [profile, setProfile] = useState(getProfile); const update = (key, value) => setProfile((item) => saveProfile({ ...item, [key]: value })); return <section className="page-section"><div className="page-title"><span>Account center</span><h1>Your RAMZY VD profile</h1><p>Manage your viewer identity and membership details.</p></div><div className="form-panel"><label>Name<input value={profile.name} onChange={(event) => update('name', event.target.value)} /></label><label>Email<input value={profile.email} onChange={(event) => update('email', event.target.value)} /></label><div className="profile-metrics"><div><strong>{profile.plan}</strong><span>Current plan</span></div><div><strong>{profile.downloads}</strong><span>Downloads</span></div></div></div></section> }
+export default Profile
